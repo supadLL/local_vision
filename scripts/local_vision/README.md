@@ -118,6 +118,7 @@ python scripts/analyze.py "photo.jpg"
 | "分析 designs 目录下的设计图，生成前端页面" | "根据 `image.png` 写一个 HTML 页面" |
 
 **规则：不说图片文件名、不说扩展名、不说 "image" 这个词。用 `--scan-dir` 最安全。**
+**使用示例:用 local-vision 扫描 test-ui 目录下的 UI 设计稿，根据返回的内容再进行html代码的编写**
 
 ---
 
