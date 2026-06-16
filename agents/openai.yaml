@@ -1,0 +1,3 @@
+interface:
+  display_name: "Local Vision"
+  short_description: "Analyze images locally with CV models — caption, detection, OCR, and visual features — producing structured text for text-only LLMs."

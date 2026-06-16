@@ -1,0 +1,19 @@
+# local_vision 依赖清单
+# Python 3.10+ 推荐；3.13 下若 PaddleOCR 装不上会自动回退到 easyocr
+
+# —— 核心（必装）——
+torch>=2.0                # BLIP 推理后端，CPU 版即可
+transformers>=4.30        # 加载 BLIP 模型
+pillow>=9.0               # 图像读取
+opencv-python>=4.8        # 图像特征 / 文字位置
+
+# —— 物体检测 ——
+ultralytics>=8.0          # YOLOv8，首次运行自动下载 yolov8n.pt (~6MB)
+
+# —— OCR（二选一，PaddleOCR 优先）——
+paddleocr>=2.7            # 中文 OCR 最强；3.13 可能装不上，会自动回退
+# 安装失败时取消下一行注释：
+# easyocr>=1.7
+
+# —— numpy（被上面多数库间接依赖，显式列一下）——
+numpy>=1.24
